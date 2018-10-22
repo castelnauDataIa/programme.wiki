@@ -6,11 +6,13 @@ Pourquoi Html, CSS et Javascript : pour donner vie et vue à vos interfaces. San
 Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
 
 
-. [Html5](https://openclassrooms.com/fr/courses/1603881-apprenez-a-creer-votre-site-web-avec-html5-et-css3)
+. [Apprenez à créer votre site web](https://openclassrooms.com/fr/courses/1603881-apprenez-a-creer-votre-site-web-avec-html5-et-css3)
 
 . [CSS3](https://cssreference.io/?utm_source=frontendfocus&utm_medium=email)
 
-. [Javascript]()
+. [Learn to code advanced](https://learn.shayhowe.com/advanced-html-css/)
+
+. [Simplified JS JAR.GON](http://jargon.js.org)
 
 
 
