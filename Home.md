@@ -14,6 +14,8 @@ Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieu
 
 . [Simplified JS JAR.GON](http://jargon.js.org)
 
+. [Github](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)
+
 
 
 
