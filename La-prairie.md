@@ -4,7 +4,8 @@ Comme évoqué dans la journée de présentation du programme de la formation no
 
 Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
 Avant toute chose : connaitre et maitriser Git : 
-. [Aide mémoire GitHUB GIT](. [Github](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf))
+
+. [Aide mémoire GitHUB GIT](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf))
 
 ### C'est parti pour un peu de HTML5, CSS3, et Javascript !
 
