@@ -1,4 +1,4 @@
-####  Programme
+
 Le programme, semaine par semaine...
 Comme évoqué dans la journée de présentation du programme de la formation nous allons procéder semaine par semaine dans le sens où nous aurons un stand up tous les jours, et une présentation sur la veille techno, permettant d'échanger vos connaissances. 
 
@@ -24,6 +24,8 @@ Avant toute chose : connaitre et maitriser Git :
 . [Tuto Flexbox](https://www.grafikart.fr/tutoriels/html-css/flexbox-806)
 
 . [A complete guide to flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+. [Library Flexbox Grid](http://flexboxgrid.com)
 
 . [CSS3](https://cssreference.io/?utm_source=frontendfocus&utm_medium=email)
 
