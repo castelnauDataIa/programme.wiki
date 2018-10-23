@@ -6,7 +6,9 @@ Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieu
 
 ##  ! Les exercices de la première semaine   : CSS Donut Whole doivent être rendus avant dimanche minuit.
 
-##  ! Les exercices de la prairie jour 4 et 5 (Javascript) doivent être rendus avant dimanche minuit ainsi que le projet AffairesConjugales. 
+##  ! Les exercices de la prairie jour 4 et 5 (Javascript), ne vous préoccupez pas de l'exercice sur le labyrinthe. 
+
+Par contre les exos JS doivent être rendus avant dimanche minuit ainsi que le projet AffairesConjugales. 
 
 Avant toute chose : connaitre et maitriser Git : 
 
