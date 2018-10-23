@@ -1,4 +1,4 @@
-****## Programme
+####  Programme
 Le programme, semaine par semaine...
 Comme évoqué dans la journée de présentation du programme de la formation nous allons procéder semaine par semaine dans le sens où nous aurons un stand up tous les jours, et une présentation sur la veille techno, permettant d'échanger vos connaissances. 
 
