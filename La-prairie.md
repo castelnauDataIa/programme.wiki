@@ -3,10 +3,10 @@
 
 Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
 
-##  ! Les exercices de la première semaine   : CSS Donut Whole doivent être rendus avant dimanche minuit.
+##  ! Les exercices de la première semaine   : CSS Donut Whole et carte de visite doivent être rendus avant dimanche minuit.
 (Ci-joint le lien avec les fichiers nécessaires : .[Css Donut Whole](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-1/tree/master/CSS%20-%20Donut%20Whole))
 
-##  ! Les exercices de la prairie jour 4 et 5 (Javascript), ne vous préoccupez pas de l'exercice sur le labyrinthe. On le verra plus tard. 
+##  ! Les exercices de la prairie jours 4 et 5 (Javascript), ne vous préoccupez pas de l'exercice sur le labyrinthe. On le verra plus tard. 
 
 Par contre les exos JS de la deuxième semaine doivent être rendus avant dimanche minuit ainsi que le projet AffairesConjugales. 
 
