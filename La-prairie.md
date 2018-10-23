@@ -1,5 +1,5 @@
 
-## N'oubliez pas de penser à Vos veilles technos !
+## N'oubliez pas de penser à vos veilles technos !
 
 Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
 
