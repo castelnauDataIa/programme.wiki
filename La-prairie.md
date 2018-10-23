@@ -37,6 +37,11 @@ Avant toute chose : connaitre et maitriser Git :
 
 
 
+## Les exercices de la première semaine   : CSS Donut Whole doivent être rendus avant dimanche minuit.
+
+## Les exercices de la prairie jour 4 et 5 (semaine d'après) doivent être rendus avant dimanche minuit ainsi que le projet 
+
+
 
 
 
