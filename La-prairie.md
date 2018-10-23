@@ -1,6 +1,5 @@
 
-Le programme, semaine par semaine...
-Comme évoqué dans la journée de présentation du programme de la formation nous allons procéder semaine par semaine dans le sens où nous aurons un stand up tous les jours, et une présentation sur la veille techno, permettant d'échanger vos connaissances. 
+## N'oubliez pas de penser à Vos veilles technos !
 
 Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
 
@@ -8,19 +7,13 @@ Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieu
 
 ##  ! Les exercices de la prairie jour 4 et 5 (Javascript), ne vous préoccupez pas de l'exercice sur le labyrinthe. On le verra plus tard. 
 
-Par contre les exos JS doivent être rendus avant dimanche minuit ainsi que le projet AffairesConjugales. 
-
-Avant toute chose : connaitre et maitriser Git : 
-
-. [Aide mémoire GitHUB GIT](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)
-
-### C'est parti pour un peu de HTML5, CSS3 et Javascript !
+Par contre les exos JS de la deuxième semaine doivent être rendus avant dimanche minuit ainsi que le projet AffairesConjugales. 
 
 #### Quelques liens utiles : 
 
 . [Apprenez à créer votre site web](https://openclassrooms.com/fr/courses/1603881-apprenez-a-creer-votre-site-web-avec-html5-et-css3)
 
-#### Les bases du CSS
+#### Les bases du CSS Html et Javascript
 
 . [Que sont les CSS ?](https://developer.mozilla.org/fr/docs/Apprendre/Commencer_avec_le_web/Les_bases_CSS)
 
