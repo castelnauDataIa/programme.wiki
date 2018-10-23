@@ -3,6 +3,11 @@ Le programme, semaine par semaine...
 Comme évoqué dans la journée de présentation du programme de la formation nous allons procéder semaine par semaine dans le sens où nous aurons un stand up tous les jours, et une présentation sur la veille techno, permettant d'échanger vos connaissances. 
 
 Les 15 prochains jours seront donc une immersion en totale autonomie sur plusieurs critères que nous aborderons tout au long de la formation.
+
+##  ! Les exercices de la première semaine   : CSS Donut Whole doivent être rendus avant dimanche minuit.
+
+##  ! Les exercices de la prairie jour 4 et 5 (Javascript) doivent être rendus avant dimanche minuit ainsi que le projet AffairesConjugales. 
+
 Avant toute chose : connaitre et maitriser Git : 
 
 . [Aide mémoire GitHUB GIT](https://services.github.com/on-demand/downloads/fr/github-git-cheat-sheet.pdf)
@@ -37,9 +42,7 @@ Avant toute chose : connaitre et maitriser Git :
 
 
 
-## Les exercices de la première semaine   : CSS Donut Whole doivent être rendus avant dimanche minuit.
 
-## Les exercices de la prairie jour 4 et 5 (semaine d'après) doivent être rendus avant dimanche minuit ainsi que le projet 
 
 
 
