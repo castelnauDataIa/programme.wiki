@@ -1,1 +1,1 @@
-Vous trouverez dans le dossier zippe tout les supports et exercices necessqire a la maitrise de Linux.
+Vous trouverez dans le dossier zippe tous les supports et exercices necessaire a la maitrise de Linux.
