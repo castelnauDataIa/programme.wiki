@@ -27,7 +27,7 @@ Votre référence est le fichier screenshot.png.
 ### Spécifications minimales
 
 Votre template HTML contiendra plusieures parties dans l'ordre : 
- * une barre de navigation
+* une barre de navigation
 * un jumbotron ayant pour id ‘home’, contenant la première partie et son contenu
 * une div ayant pour id ‘who’, contenant la seconde partie et son contenu
 * une div ayant pour id ‘get-involved’, contenant la troisième partie et son contenu
@@ -44,6 +44,13 @@ Bootstrap. Le fichier custom.css est mis à votre disposition à cet effet. Vous
 modification dans le fichier bootstrap.min.css.
 Votre site doit être responsive. Vous devrez redimensionner/replacer certaines choses. Voir les
 screenshot-max1199.png, screenshot-max991.png et screenshot-max767.png
+
+Pour l’affichage sur smartphone (max-width: 767px), votre barre de navigation ne doit afficher que
+le logo et une icône pour accéder au menu.
+Pour afficher les icônes qui ne sont pas présentent dans les images, vous utiliserez Font Awesome
+(http://fortawesome.github.io/Font-Awesome/) qui est déjà intégré au projet.
+Conseil : servez-vous de la documentation de [Bootstrap](https://getbootstrap.com/), elle est très complète et bourrée
+d'exemples
 
 
 . [Github Pages](https://putaindecode.io/fr/articles/github/pages/site-web-gratuit/)
