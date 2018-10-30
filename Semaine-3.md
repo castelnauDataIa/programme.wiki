@@ -5,12 +5,16 @@ Stand up ! 👍
 
  Serge : Manipulations et erreurs d'interprétation en ML
 
-## Bootstrap
+## Bootstrap 
 Pour le plaisir de certains(es) cette semaine vous aborderez Bootstrap dans le même concept que l'exercice CSS précédent.
+ 
+L'exercice : One Million Lines
 
 ### Introduction
 
 Vous allez reproduire une maquette relativement basique avec Bootstrap.
+
+
 
 ### Objectifs pédagogiques
 
