@@ -1,9 +1,16 @@
 # Lundi
 Stand up ! 👍 
 
-### Veille Techno 
+## Veille Techno 
 
  Serge : Manipulations et erreurs d'interprétation en ML
+
+## Bases de données
+Cette semaine on attaque SQL et Python
+- Modelisation des bases de données relationnelles
+- Commandes SQL, LDD
+- Définition des contraintes
+- Lancement du projet Santé 1ère partie deadline 18 novembre minuit
 
 ## Bootstrap 
 Pour le plaisir de certains(es) cette semaine vous aborderez Bootstrap dans le même concept que l'exercice CSS précédent.
@@ -13,8 +20,6 @@ L'exercice : One Million Lines
 ### Introduction
 
 Vous allez reproduire une maquette relativement basique avec Bootstrap.
-
-
 
 ### Objectifs pédagogiques
 
@@ -56,20 +61,39 @@ Pour afficher les icônes qui ne sont pas présentent dans les images, vous util
 Conseil : servez-vous de la documentation de [Bootstrap](https://getbootstrap.com/), elle est très complète et bourrée
 d'exemples
 
-
 . [Github Pages](https://putaindecode.io/fr/articles/github/pages/site-web-gratuit/)
-### Mardi
 
-Veille Techno
+# Mardi
 
-### Mercredi
+## Veille Techno
+Joris : Controle et validation des documents HTML
+## BDD
+- Commandes SQL, LDD
 
-Veille Techno
+# Mercredi
+## Veille Techno
+Melody : ?
+## BDD
+- Définition des contraintes
 
-### Jeudi
+# Jeudi
+## Veille Techno
+Célia : Art et IA
+## Programmation en Python : Les basiques
+- Types
+- Conteneurs
+- Structures de contrôle
+- Fonctions
+- POO
+- Gestion des fichiers
 
-Veille Techno
-
-#### Vendredi
-
-Veille Techno
+# Vendredi
+## Veille Techno
+Amandine : ia et e-commerce
+## Programmation en Python : Conception de Notebooks et Quiz
+- Types
+- Conteneurs
+- Structures de contrôle
+- Fonctions
+- POO
+- Gestion des fichiers
