@@ -1,3 +1,8 @@
+
+Cette semaine on attaque SQL et Python
+- Bases de données et les basique de la programmation
+- Lancement du projet Santé 1ère partie deadline 18 novembre minuit
+
 # Lundi
 Stand up ! 👍 
 
@@ -6,11 +11,7 @@ Stand up ! 👍
  Serge : Manipulations et erreurs d'interprétation en ML
 
 ## Bases de données
-Cette semaine on attaque SQL et Python
 - Modelisation des bases de données relationnelles
-- Commandes SQL, LDD
-- Définition des contraintes
-- Lancement du projet Santé 1ère partie deadline 18 novembre minuit
 
 ## Bootstrap 
 Pour le plaisir de certains(es) cette semaine vous aborderez Bootstrap dans le même concept que l'exercice CSS précédent.
