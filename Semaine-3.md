@@ -73,7 +73,7 @@ Joris : Controle et validation des documents HTML
 
 # Mercredi
 ## Veille Techno
-Melody : ?
+Melody : IA et cuisine
 ## BDD
 - Définition des contraintes
 
