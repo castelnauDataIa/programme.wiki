@@ -20,7 +20,7 @@ L'exercice : One Million Lines
 
 ### Introduction
 
-Vous allez reproduire une maquette relativement basique avec Bootstrap.
+Vous allez reproduire une maquette relativement basique avec Bootstrap. Vous trouverez les fichiers nécessaires à cet exo dans le programme.
 
 ### Objectifs pédagogiques
 
