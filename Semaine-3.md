@@ -64,10 +64,27 @@ d'exemples
 
 . [Github Pages](https://putaindecode.io/fr/articles/github/pages/site-web-gratuit/)
 
+ ### Spécifications bonus
+
+Vous implémenterez le smoothscroll. Cet effet fait défiler la page "lentement" lorsque l’utilisateur
+clique sur un lien du menu ou la flèche qui permet de remonter au début de la page. Votre code
+JavaScript se trouvera dans le fichier smoothscroll.js lui même situé dans le dossier js.
+Libre à vous de réaliser d’autres bonus. Soyez imaginatif !
+
+### Rendu
+
+N’hésitez pas à rendre un travail incomplet même si vous avez eu l’un ou l’autre blocage, il y a des
+points à prendre partout..
+Vous rendrez un repo Github contenant tous les fichiers du projet
+Si vous réalisez des bonus libres, indiquez-nous ce que vous avez fait dans un fichier bonus.txt que vous ajouterez dans votre repo.
+Les bonus ne seront évaluésque si vous avez au moins 80% des points sur les spécifications minimales
+
+### Exercice à rendre avant jeudi minuit.
+
 # Mardi
 
 ## Veille Techno
-Joris : Controle et validation des documents HTML
+Joris : Contrôle et validation des documents HTML
 ## BDD
 - Commandes SQL, LDD
 
