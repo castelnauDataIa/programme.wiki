@@ -79,7 +79,7 @@ Vous rendrez un repo Github contenant tous les fichiers du projet
 Si vous réalisez des bonus libres, indiquez-nous ce que vous avez fait dans un fichier bonus.txt que vous ajouterez dans votre repo.
 Les bonus ne seront évaluésque si vous avez au moins 80% des points sur les spécifications minimales
 
-### Exercice à rendre avant jeudi minuit.
+### Exercice à rendre avant dimanche minuit.
 
 # Mardi
 
