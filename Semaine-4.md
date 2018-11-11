@@ -135,10 +135,11 @@ Tout le contraire de la vie professionnelle à laquelle nous sommes là pour vou
 Puis atelier en situation réelle avec le 
 #### LegoForScrum.
 
-## Comme je sais que mercredi vous avez d'autres occupations... 
+## mercredi vous serez occupés avec le Jobstik...Cet exercice ne sera à rendre que pour mardi prochain avant minuit : 
 
-Cet exercice ne sera à rendre que pour mardi prochain avant minuit : # Modélisation entité-association
-# Objectifs
+### Modélisation entité-association
+
+### Objectifs
 * Lire un diagramme
 * Modéliser une BDD
 * Modéliser une application
