@@ -48,7 +48,7 @@ Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer 
 
 ## A rendre pour dimanche minuit (pour tout le monde) : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
 
-##La coercition
+## La coercition
 **Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
 * pareil(2, 3); // le type est le même 
 * pareil(2,"2"); // le type est différent 
