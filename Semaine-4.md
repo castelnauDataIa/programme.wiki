@@ -22,8 +22,8 @@ Voici quelques astuces en plus pour vous y préparer.
 ### Les outils
 * Joindre l'utile à l'agréable en regardant des série et films en VOST
 * En lisant des bouquins en anglais aussi (fan de comics assemble ! )
-* (Le must en gratuit)[https://www.duolingo.com/]
-* (Apprendre l'anglais ET comment concevoir un site affreux)[Apprendre l'anglais ET comment concevoir un site affreux]
+* [Le must en gratuit](https://www.duolingo.com/)
+* [Apprendre l'anglais ET comment concevoir un site affreux](Apprendre l'anglais ET comment concevoir un site affreux)
 
 Le plein de leçons gratuites en ligne
 
