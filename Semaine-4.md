@@ -35,15 +35,16 @@ Le plein de leçons gratuites en ligne
 
 # Kata
 
-Exercice qui consiste à résoudre une problématique en groupe. Comme vous êtes 24 c'est difficile pour que vous le fassiez tous ensemble. Donc les Kata seront répartis chaque mardi avec des groupes différents. Pour cette première, je nomme  
+Exercice qui consiste à résoudre une problématique en groupe. Comme vous êtes 24 c'est difficile pour que vous le fassiez tous ensemble. Donc les Kata seront répartis chaque mardi avec des groupes différents. Pour cette première, je nomme : 
 Célia, Valentin, Mathieu ,Nassim, Islème et Axel.
+
 Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer sachant qu'il y en aura pour tout le monde dans les semaines à venir. Voici l'exercice :
 
 ### En Javascript, écrire une fonction “masquer()” telle que : 
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
-## A rendre pour dimanche minuit : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
+## A rendre pour dimanche minuit (pour tout le monde) : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
 
 #### La coercition
 **Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
