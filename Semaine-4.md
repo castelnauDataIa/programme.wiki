@@ -38,7 +38,7 @@ Le plein de leçons gratuites en ligne
 Exercice qui consiste à résoudre une problématique en groupe. Comme vous êtes 24 c'est difficile pour que vous le fassiez tous ensemble. Donc les Kata seront répartis chaque mardi avec des groupes différents. Pour cette première, je nomme : 
 Célia, Valentin, Mathieu ,Nassim, Islème et Axel.
 
-Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer mais sachant qu'il y en aura pour tout le monde dans les semaines à venir ..
+Cet exercice se fera sur le vidéo proj. Libre au reste du groupe bien sûr d'y participer mais sachant qu'il y en aura pour tout le monde dans les semaines à venir ....
 
  Voici l'exercice :
 
