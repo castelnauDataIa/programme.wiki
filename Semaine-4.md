@@ -124,7 +124,7 @@ Tout le contraire de la vie professionnelle à laquelle nous sommes là pour vou
 
 
 ## Présentation de l'agilité sur les grandes lignes
-Puis atelier en situation réelle avec le >LegoForSrum.
+Puis atelier en situation réelle avec le  #### LegoForSrum.
  
 
 # Mercredi
@@ -132,7 +132,7 @@ Puis atelier en situation réelle avec le >LegoForSrum.
 Axel : ia et écologie
 
 ### Jobstik
-Comme Rémy l'a évoqué, tout le monde doit y être présent l'après midi pour le Job dating. Libre à ceux qui veulent y être dès le matin. 
+Comme Rémy l'a évoqué, tout le monde doit être présent l'après midi pour le Job dating. Libre à ceux qui veulent y être dès le matin. 
 
 ## BDD
 - CRUD
