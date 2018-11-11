@@ -76,6 +76,11 @@ Rachel : ia et viellesse, pourquoi le japon change d'orientation
 ## BDD
 - Commandes SQL, CRUD
 
+## L'Agilité à l'honneur !!
+Présentation de l'agilité sur les grandes lignes
+Puis atelier en situation réelle avec le >LegoForSrum.
+ 
+
 # Mercredi
 ## Veille Techno 
 Axel : ia et écologie
