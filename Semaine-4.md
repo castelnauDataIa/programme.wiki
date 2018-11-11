@@ -31,6 +31,31 @@ Le plein de leçons gratuites en ligne
 * https://www.esolcourses.com/uk-english/beginners-course/free-english-lessons.html
 * http://www.talkenglish.com/speaking/listbasics.aspx
 
+## Exercices : [les fonctions](http://www.boitasite.com/pdf/javascript/javascript-lyon.pdf)
+
+# Kata
+
+Exercice qui consiste à résoudre une problématique en groupe. Comme vous êtes 24 c'est difficile pour que vous le fassiez tous ensemble. Donc les Kata seront répartis chaque mardi avec des groupes différents. Pour cette première, je nomme  
+Célia, Valentin, Mathieu ,Nassim, Islème et Axel.
+Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer sachant qu'il y en aura pour tout le monde dans les semaines à venir.
+
+### En Javascript, écrire une fonction “masquer()” telle que : 
+* 1 string en entrée
+* remplace tous les caractères sauf les 4 derniers par “#”
+
+#### La coercition 
+**Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
+* pareil(2, 3); // le type est le même 
+* pareil(2,"2"); // le type est différent 
+
+### Randori
+En Javascript, écrire une fonction “maxEtMin()”telle que : 
+* 1 string constitué de chiffres séparés par des espaces en entrée
+* renvoie un string contenant le nombre le plus haut ainsi que le plus bas
+
+
+
+
 
 
 
