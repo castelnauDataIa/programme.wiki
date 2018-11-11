@@ -16,7 +16,7 @@ Lucas : ia et E.T
 ### Le topo
 
 Pour la certification, on va vous demander de résumer votre projet en anglais.
-Ca tombe bien parce que vous allez brasser de l'anglais tout le long de la formation (veille techno, documentation, recherche de solutions, etc).
+Cela tombe bien parce que vous allez brasser de l'anglais tout le long de la formation (veille techno, documentation, recherche de solutions, etc).
 Voici quelques astuces en plus pour vous y préparer.
 
 ### Les outils
