@@ -37,21 +37,27 @@ Le plein de leçons gratuites en ligne
 
 Exercice qui consiste à résoudre une problématique en groupe. Comme vous êtes 24 c'est difficile pour que vous le fassiez tous ensemble. Donc les Kata seront répartis chaque mardi avec des groupes différents. Pour cette première, je nomme  
 Célia, Valentin, Mathieu ,Nassim, Islème et Axel.
-Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer sachant qu'il y en aura pour tout le monde dans les semaines à venir.
+Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer sachant qu'il y en aura pour tout le monde dans les semaines à venir. Voici l'exercice :
 
 ### En Javascript, écrire une fonction “masquer()” telle que : 
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
-#### La coercition 
+## A rendre pour dimanche minuit :
+#### La coercition
 **Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
 * pareil(2, 3); // le type est le même 
 * pareil(2,"2"); // le type est différent 
 
-### Randori
+#### En Javascript, écrire une fonction “maxEtMin()”telle que : 
 En Javascript, écrire une fonction “maxEtMin()”telle que : 
 * 1 string constitué de chiffres séparés par des espaces en entrée
 * renvoie un string contenant le nombre le plus haut ainsi que le plus bas
+
+**Exemple**
+* maxEtMin("1 2 3 4 5"); // return "5 1"
+* maxEtMin("1 2 -3 4 5"); // return "5 -3"
+* maxEtMin("1 9 3 4 -5"); // return "9 -5"  
 
 
 
