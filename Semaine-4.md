@@ -43,7 +43,8 @@ Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer 
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
-## A rendre pour dimanche minuit :
+## A rendre pour dimanche minuit : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
+
 #### La coercition
 **Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
 * pareil(2, 3); // le type est le même 
@@ -57,16 +58,15 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 **Exemple**
 * maxEtMin("1 2 3 4 5"); // return "5 1"
 * maxEtMin("1 2 -3 4 5"); // return "5 -3"
-* maxEtMin("1 9 3 4 -5"); // return "9 -5"  
-
-
-
-
-
-
-
-
-
+* maxEtMin("1 9 3 4 -5"); // return "9 -5" 
+ 
+#### Nombre unique :
+Grâce à une fonction findUniqNumber(), trouvez le nombre unique dans une liste de nombres.
+Exemple :
+ 
+       findUniqNumber([ 1, 1, 1, 2, 1, 1 ]) === 2
+       findUniqNumber([ 0, 0, 0.55, 0, 0 ]) === 0.55    
+       findUniqNumber([ 1, 3, 1, 2, 3, 1 ]) === 2
 
 # Mardi
 
