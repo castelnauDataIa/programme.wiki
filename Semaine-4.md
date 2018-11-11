@@ -139,7 +139,7 @@ Puis atelier en situation réelle avec le
 
 ### Modélisation entité-association
 
-### Objectifs
+### Objectifs : reprendre sur un nouvel exercice ce que vous avez acquis la semaine dernière 👍 
 * Lire un diagramme
 * Modéliser une BDD
 * Modéliser une application
