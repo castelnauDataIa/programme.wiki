@@ -46,9 +46,9 @@ Cet exercice se fera sur le vidéo proj. Libre au reste du groupe bien sûr d'y 
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
-## Passons à la suite ! (pour tout le monde) : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
+### Passons à la suite ! (pour tout le monde) : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
 
-### Les prochains exercices sont à rendre individuellement pour dimanche avant minuit
+## Les prochains exercices sont à rendre individuellement pour dimanche avant minuit
 
 
 ## La coercition
