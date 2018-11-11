@@ -4,7 +4,7 @@
 Lucas : ia et E.T
 ### Encore du Javascript !
 
-* ([https://jgthms.com/javascript-in-14-minutes/])
+* [https://jgthms.com/javascript-in-14-minutes/]
 * [https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript]
 * [http://javascript.info/]
 * [http://jargon.js.org/]
@@ -27,9 +27,9 @@ Voici quelques astuces en plus pour vous y préparer.
 
 Le plein de leçons gratuites en ligne
 
-* [https://mooec.com/]
-* [https://www.esolcourses.com/uk-english/beginners-course/free-english-lessons.html][]
-* [http://www.talkenglish.com/speaking/listbasics.aspx]
+* https://mooec.com/
+* https://www.esolcourses.com/uk-english/beginners-course/free-english-lessons.html
+* http://www.talkenglish.com/speaking/listbasics.aspx
 
 
 
