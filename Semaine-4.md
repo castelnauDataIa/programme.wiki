@@ -4,13 +4,13 @@
 Lucas : ia et E.T
 ### Encore du Javascript !
 
-* [https://jgthms.com/javascript-in-14-minutes/]
-* [https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript]
-* [http://javascript.info/]
-* [http://jargon.js.org/]
-* [https://medium.com/level-up-web/top-free-online-resources-to-learn-coding-bd04921082d6]
-* [https://codeburst.io/60-javascript-tutorials-walkthroughs-cb315cc1947e]
-* [https://bytearcher.com/articles/roadmap-for-learning-javascript-language/]
+* https://jgthms.com/javascript-in-14-minutes/
+* https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript
+* http://javascript.info/
+* http://jargon.js.org/
+* https://medium.com/level-up-web/top-free-online-resources-to-learn-coding-bd04921082d6
+* https://codeburst.io/60-javascript-tutorials-walkthroughs-cb315cc1947e
+* https://bytearcher.com/articles/roadmap-for-learning-javascript-language/
 
 ## Bosser son anglais
 ### Le topo
