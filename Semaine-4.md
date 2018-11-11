@@ -46,7 +46,10 @@ Cet exercice se fera sur le vidéo proj. Libre à tous bien sûr d'y participer 
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
-## A rendre pour dimanche minuit (pour tout le monde) : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
+## Passons à la suite ! (pour tout le monde) : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
+
+### Les prochains exercices sont à rendre individuellement Pour dimanche avant minuit
+
 
 ## La coercition
 **Exercice :** créer une fonction qui prend deux objets en entrée et écrit dans la console si leur type est * identique ou pas.
