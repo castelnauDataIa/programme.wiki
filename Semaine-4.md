@@ -59,7 +59,6 @@ Cet exercice se fera sur le vidéo proj. Libre au reste du groupe bien sûr d'y 
 ### Autres exercices 👍 
 
 #### En Javascript, écrire une fonction “maxEtMin()”telle que : 
-En Javascript, écrire une fonction “maxEtMin()”telle que : 
 * 1 string constitué de chiffres séparés par des espaces en entrée
 * renvoie un string contenant le nombre le plus haut ainsi que le plus bas
 
