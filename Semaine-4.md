@@ -4,7 +4,7 @@
 Lucas : ia et E.T
 ### Encore du Javascript !
 
-* ([https://jgthms.com/javascript-in-14-minutes/])
+* ()[https://jgthms.com/javascript-in-14-minutes/]
 * ([https://openclassrooms.com/courses/apprenez-a-coder-avec-javascript])
 * ([http://javascript.info/])
 * ([http://jargon.js.org/])
