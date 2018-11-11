@@ -56,6 +56,8 @@ Cet exercice se fera sur le vidéo proj. Libre au reste du groupe bien sûr d'y 
 * pareil(2, 3); // le type est le même 
 * pareil(2,"2"); // le type est différent 
 
+### Autres exercices 👍 
+
 #### En Javascript, écrire une fonction “maxEtMin()”telle que : 
 En Javascript, écrire une fonction “maxEtMin()”telle que : 
 * 1 string constitué de chiffres séparés par des espaces en entrée
@@ -73,6 +75,17 @@ Exemple :
        findUniqNumber([ 1, 1, 1, 2, 1, 1 ]) === 2
        findUniqNumber([ 0, 0, 0.55, 0, 0 ]) === 0.55    
        findUniqNumber([ 1, 3, 1, 2, 3, 1 ]) === 2
+
+Développez la fonction getMiddle(input_text) : 
+* Si input_text contient un nombre impair d'éléments, la fonction renvoie le caractère du milieu.
+* Sinon, elle renvoie les deux caractères du milieu.
+
+**Exemples:**
+
+* getMiddle("test") renvoie "es"
+* getMiddle("testing") renvoie "t"
+* getMiddle("middle") renvoie "dd"
+* getMiddle("A") renvoie "A"
 
 # Mardi
 
