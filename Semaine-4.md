@@ -132,7 +132,8 @@ Tout le contraire de la vie professionnelle à laquelle nous sommes là pour vou
     * [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
     * [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
 ## Présentation de l'agilité sur les grandes lignes
-Puis atelier en situation réelle avec le  #### LegoForSrum.
+Puis atelier en situation réelle avec le 
+#### LegoForSrum.
 
 ## Comme je sais que mercredi vous avez d'autres occupations... 
 
