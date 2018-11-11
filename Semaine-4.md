@@ -133,7 +133,7 @@ Tout le contraire de la vie professionnelle à laquelle nous sommes là pour vou
     * [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
 ## Présentation de l'agilité sur les grandes lignes
 Puis atelier en situation réelle avec le 
-#### LegoForSrum.
+#### LegoForScrum.
 
 ## Comme je sais que mercredi vous avez d'autres occupations... 
 
