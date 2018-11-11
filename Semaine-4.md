@@ -48,7 +48,7 @@ Cet exercice se fera sur le vidéo proj. Libre au reste du groupe bien sûr d'y 
 
 ## Passons à la suite ! (pour tout le monde) : N'hésitez pas à revoir ou à faire [sololearn](https://www.sololearn.com/) pour tout ce qui est de base.
 
-### Les prochains exercices sont à rendre individuellement Pour dimanche avant minuit
+### Les prochains exercices sont à rendre individuellement pour dimanche avant minuit
 
 
 ## La coercition
@@ -83,6 +83,7 @@ Rachel : ia et viellesse, pourquoi le japon change d'orientation
 - Commandes SQL, CRUD
 
 ## L'Agilité à l'honneur !!
+
 ### Débriefing
 * Travailler en équipe, c'est une vraie compétence :
 
@@ -111,7 +112,7 @@ avec de bonnes méthodes et une bonne organisation, on peut travailler avec n'im
     * Le "mais c'est la faute de ..." n'a aucune valeur, le client s'en moque
 
 * Le système éducatif n'apprend pas la collaboration, mais entretient l'individualisation et la réussite personnelle.
-Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale est censée préparer...).
+Tout le contraire de la vie professionnelle à laquelle nous sommes là pour vous y préparer.
 
 * Pour en savoir plus :
 
@@ -122,13 +123,16 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 
 
 
-Présentation de l'agilité sur les grandes lignes
+## Présentation de l'agilité sur les grandes lignes
 Puis atelier en situation réelle avec le >LegoForSrum.
  
 
 # Mercredi
 ## Veille Techno 
 Axel : ia et écologie
+
+### Jobstik
+Comme Rémy l'a évoqué, tout le monde doit y être présent l'après midi pour le Job dating. Libre à ceux qui veulent y être dès le matin. 
 
 ## BDD
 - CRUD
