@@ -131,7 +131,7 @@ Tout le contraire de la vie professionnelle à laquelle nous sommes là pour vou
     * [Communication Non Violente (CNV)](http://apprendreaeduquer.fr/972/)
     * [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
     * [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
-## Présentation de l'agilité sur les grandes lignes
+## Présentation de l'agilité dans les grandes lignes
 Puis atelier en situation réelle avec le 
 #### LegoForScrum.
 
