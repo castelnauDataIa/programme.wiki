@@ -139,7 +139,7 @@ Puis atelier en situation réelle avec le
 * Le futur de javascript : https://ponyfoo.com/articles/tc39-ecmascript-proposals-future-of-javascript
 * Alors comme ça vous pensez connaître Js? https://performancejs.com/post/hde6d32/The-Best-Frontend-JavaScript-Interview-Questions-%28written-by-a-Frontend-Engineer%29
 * De l'UI directement en Js : https://redom.js.org/
-* Une librairie front-end en Js en moins d'1kb : https://github.com/hyperapp/hyperapp
+* Une librairie front-end en Js : https://github.com/hyperapp/hyperapp
 * Un easter egg pour une personne : http://einaregilsson.com/an-easter-egg-for-one-user-luke-skywalker/
 
 # Mercredi
