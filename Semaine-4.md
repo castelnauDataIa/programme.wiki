@@ -146,6 +146,11 @@ Puis atelier en situation réelle avec le
 ## Veille Techno 
 Axel : ia et écologie
 
+* [Petit récap sur les fonctions javascript] (http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
+* [Du javascript partout] (http://www.javascriptoo.com/)
+* [Et toujours des tutos!] (http://www.tutset.com/)
+* [Awesome!] (https://github.com/sindresorhus/awesome)
+
 ### Jobstik
 Comme Rémy l'a évoqué, tout le monde doit être présent l'après midi pour le Job dating. Libre à ceux qui veulent y être dès le matin. 
 
@@ -173,9 +178,7 @@ Qais : ia et smartphone
 ## Programmation en Python : Numpy
 - Accès et manipulation de la base de donnée : La ferme
 
-#### 
-#### Développez une appli pour gérer votre Pomodoro. (L'idée c'est que chaque groupe ait son Pomodoro)
-
+#### Développez votre Pomodoro. (L'idée c'est qu'il y en ait un par groupe)
 
 ![Screencap](https://camo.githubusercontent.com/c95df0dc2e865b83bc11ff68c99b1eb6cf032337/68747470733a2f2f7777772e657665726e6f74652e636f6d2f6c2f41414534657048486234564f3636514a75682d656b684e43647155722d7065454a6f4d422f696d6167652e706e67)
 * décider de la tâche à effectuer ;
@@ -184,6 +187,9 @@ Qais : ia et smartphone
 * prendre une courte pause (5 minutes) ;
 * tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
 ![Mind blown](https://media.giphy.com/media/EldfH1VJdbrwY/giphy.gif)
+
+### En vrac
+
 
 
 
