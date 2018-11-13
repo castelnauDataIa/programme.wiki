@@ -159,6 +159,13 @@ Mathieu : Ia et agriculture
 - Numpy
 - Accès aux bases de données
 
+### Exercice Javascript
+
+String unique
+Grâce à une fonction findUniqString(), trouvez le string unique qui n'est pas composé des mêmes caractères que les autres strings de la liste.
+* findUniqString([ 'Aa', 'aaa', 'aaaaa', 'BbBb', 'Aaaa', 'AaAaAa', 'a' ]) === 'BbBb'
+* findUniqString([ 'abc', 'acb', 'bac', 'foo', 'bca', 'cab', 'cba' ]) === 'foo'   
+
 # Vendredi
 ## Veille Techno
 Qais : ia et smartphone
