@@ -1,4 +1,4 @@
-# Unbuntu, Nodes.js, Express, POO et JSON, veille techno.
+# Unbuntu, Nodes.js, Express, POO et JSON, Veille techno.
 
 # Lundi 
 
