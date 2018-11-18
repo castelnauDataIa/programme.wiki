@@ -43,7 +43,7 @@ Commençons par les notions de bases
 
 
 ## Mercredi
-### Révisions
+
 ### Le scope en javascript
 * [JS : the good parts](http://gnab.github.io/js-workshop/#1)
 * [MDN : Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
@@ -89,9 +89,14 @@ Commençons par les notions de bases
      # Que donne "node scope3.js"?
 
 ## Jeudi
-### Randori : Presque Minuit!
-* Ecrivez une fonction minutesTillMidnight(heure), où _heure_ est sous la forme "HH:MM".
-* Cette fonction renvoie le nombre de minutes qui séparent _heure_ de minuit.
+: développer un nombre
+* Rédigez une fonction expandedForm qui écrive un nombre sous sa forme développée.
+* **Exemple **: 
+
+        expandedForm(12); // Should return '10 + 2*1'
+        expandedForm(42); // Should return '4*10 + 2*1'
+        expandedForm(70304); // Should return '7*10000 + 3*100 + 4*1'   
+
 
 ### JSON, comment ça marche?
 ![Jason?](http://static1.comicvine.com/uploads/original/13/135089/5440740-9779688409-39705.jpg)
