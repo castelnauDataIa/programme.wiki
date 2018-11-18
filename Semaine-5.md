@@ -1,3 +1,5 @@
+Lundi
+
 ## Premiers pas avec la ligne de commande
 
 * [Interface système](https://fr.wikipedia.org/wiki/Interface_système)
@@ -21,7 +23,9 @@ sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.de
 
 [Documentation dpkg](https://doc.ubuntu-fr.org/dpkg)
  
+### Présentation des méthodes agiles
 
+[Comment bien travailler en Agile](https://docs.google.com/presentation/d/19lDHdIFVB5VD34tKpjO_hP8-I2s6hwz2mTw4rx802CQ/edit#slide=id.ge353e23f3_0_114)
 
 
 
