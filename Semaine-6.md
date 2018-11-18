@@ -98,44 +98,6 @@ Commençons par les notions de bases
         expandedForm(70304); // Should return '7*10000 + 3*100 + 4*1'   
 
 
-### JSON, comment ça marche?
-![Jason?](http://static1.comicvine.com/uploads/original/13/135089/5440740-9779688409-39705.jpg)
-Non, pas lui.
-* JSON est une syntaxe pour sérialiser des données. En français, ça permet de stocker des données dans un fichier qui ressemble à du texte. Ainsi, fini de caler vos données en dur dans le Js (youpi!). L'indentation est facultative mais c'est mieux quand c'est lisible. Exemple : 
-
-        {
-          "name": "test",
-          "description": "Ici, on teste JSON",
-          "keywords": ["JSON", "test"],
-          "memo": {
-            "day": "23012017",
-              "lieu": "salle de formation"
-          }
-        }
-
-* Dans javascript, on a même un objet spécialement pour ça : JSON (hé oui). Dans celui-ci, deux méthodes principalement vont nous intéresser : 
-
-    * JSON.parse() : transforme du JSON en éléments lisibles par javascript.
-    * JSON.stringify() : convertit depuis javascript en JSON. 
-
-* Et pour l'instant, c'est tout ce dont vous aurez besoin.  
-
-#### Quelques liens pour la forme 
-* [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
-* [Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
-
-### Mise en application
-**Diaporama sans POO**
-
-Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
-et utilisez le pour faire défiler automatiquement les photos dans une img.
-
-**Diaporama en POO**
-
-Même chose mais en créant des objets Diaporama
-```javascript
-var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
-```
 
 ## Vendredi
 ### Ergonomie & accessibilité
