@@ -95,6 +95,10 @@ Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
 
 * [Au cas où, on reprend du début.](http://jstherightway.org/)
 
+### [Json](http://json.org) (Javascript Objet Notation)
+
+
+
 ### Programmation Orientée Objet : 
 Définition extraite de [wikipédia](https://fr.wikipedia.org/wiki/Programmation_orientée_objet) sur la POO
 >Il consiste en la définition et l'interaction de briques logicielles appelées objets ; un objet représente un concept, une idée ou toute entité du monde physique, comme une voiture, une personne ou encore une page d'un livre. Il possède une structure interne et un comportement, et il sait interagir avec ses pairs. Il s'agit donc de représenter ces objets et leurs relations ; l'interaction entre les objets via leurs relations permet de concevoir et réaliser les fonctionnalités attendues, de mieux résoudre le ou les problèmes. Dès lors, l'étape de modélisation revêt une importance majeure et nécessaire pour la POO. C'est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
@@ -128,7 +132,7 @@ let bal = {
     retirerCourrier: function(){...}
 }
 ```
-Mais vous allez dire : "ce n'est pas du Javascript ça ??" Et bien oui et non.. Nous avons utilisé un [littéral initialisateur](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Opérateurs/Initialisateur_objet) au format [Json](http://json.org) (Javascript Objet Notation).
+Mais vous allez dire : "ce n'est pas du Javascript ça ??" Et bien oui et non.. Nous avons utilisé un [littéral initialisateur](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Opérateurs/Initialisateur_objet) au format Json
 Ce qu'il faut savoir c'est qu'en Javascript il y a plusieurs façons de créer un objet. Bien que nous utiliserons principalement les initialisateurs voici comment peut également s'écrire l'exemple ci-dessus.
 
 ```Javascript
@@ -145,7 +149,9 @@ bal.deposerCourrier(courrierx)
 ```
 [Utiliser les objets](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Utiliser_les_objets). 
 
-**Premier exercice** : en TDD compléter le code ci-dessus  pour déposer et retirer le courrier de la boîte aux lettres.
+**Premier exercice** 👍 
+
+Compléter le code ci-dessus  pour déposer et retirer le courrier de la boîte aux lettres.
 Maintenant que nous avons modélisé notre premier objet, revenons à la conception. Le facteur doit délivrer un courrier à une adresse mais ce n'est pas la boîte aux lettres qui a une adresse, c'est l'habitation. Le **facteur** *dépose* le **courrier** dans la **boîte aux lettres** d'une **habitation** sise à une adresse.
 Un nouvel objet vient d'apparaître, modélisons le :
 ```Javascript
@@ -158,7 +164,7 @@ let habitation = {
          }
 }
 ```
-Le problème maintenant est que si devons modéliser les maisons d'un village, il faudrait dupliquer 200 fois ce code en changeant l'adresse. Le développeur étant un fénéant devant l'éternel (dixit Laurent 😉 ) il a inventé un système pour créer plus simplement les objets à partir d'un modèle.
+Le problème maintenant est que si nous devons modéliser les maisons d'un village, il faudrait dupliquer 200 fois ce code en changeant l'adresse. Le développeur étant un fainéant devant l'éternel il a inventé un système pour créer plus simplement les objets à partir d'un modèle.
 
 ```Javascript
 function Habitation(adresse){
@@ -170,7 +176,7 @@ function Habitation(adresse){
     }
 }
 maison1 = new Habitation("Chemin des développeurs");
-maison2 = new Habitation("Route de St go");
+maison2 = new Habitation("Route de Castelnau");
 [...]
 ```
 De cette manière lorsque l'on instancie une maison à partir du modèle **Habitation** cette maison possède une boîte aux lettres.
@@ -200,9 +206,9 @@ Créez une classe Chrono avec :
 
 # Vendredi
 
-Un petit dernier pour la route pou dimanche minuit
+Un petit dernier pour la route pour dimanche minuit
 
-#### Exercice 2 : bonjour madame la marchande
+#### Exercice : bonjour madame la marchande
 Créez une classe Produit :
 * nom
 * prix  
@@ -227,6 +233,7 @@ Créez une classe Panier avec :
 
 **Bonus :** reprendre cet exemple en ajoutant une classe Viennoiserie qui hérite de la classe Produit en lui ajoutant l'attribut booléen _frais_. 
 
+###Bonne semaine à toutes et tous 💯 🙂
 
 
 
