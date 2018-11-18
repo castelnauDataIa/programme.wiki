@@ -58,7 +58,9 @@ Vous devez être au moins au niveau 3.
 
 Vidéo de présentation
 
-* (https://www.youtube.com/playlist?list=PLVHlCYNvnqYqjnypg2Czw4vVjTL2gB7_e)
+* https://www.youtube.com/playlist?list=PLVHlCYNvnqYqjnypg2Czw4vVjTL2gB7_e
+* https://www.edx.org/course/introduction-to-nodejs-4
+
 
 
 
