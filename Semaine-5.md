@@ -30,9 +30,7 @@ sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.de
 
 [Comment bien travailler en Agile](https://docs.google.com/presentation/d/19lDHdIFVB5VD34tKpjO_hP8-I2s6hwz2mTw4rx802CQ/edit#slide=id.ge353e23f3_0_114)
 
-### Exercice à rendre pour dimance minuit
-
-
+#### Il est vivement recommandé d'appliquer ces méthodes sur vos prochains travaux de groupe
 
 # Mardi
 ## Nodes.js
