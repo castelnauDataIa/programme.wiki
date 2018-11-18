@@ -96,10 +96,45 @@ Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
 * [Au cas où, on reprend du début.](http://jstherightway.org/)
 
 ### [Json](http://json.org) (Javascript Objet Notation)
+### JSON, comment ça marche?
+![Jason?](http://static1.comicvine.com/uploads/original/13/135089/5440740-9779688409-39705.jpg)
+Non, pas lui.
+* JSON est une syntaxe pour sérialiser des données. En français, ça permet de stocker des données dans un fichier qui ressemble à du texte. Ainsi, fini de caler vos données en dur dans le Js (youpi!). L'indentation est facultative mais c'est mieux quand c'est lisible. Exemple : 
 
+        {
+          "name": "test",
+          "description": "Ici, on teste JSON",
+          "keywords": ["JSON", "test"],
+          "memo": {
+            "day": "23012017",
+              "lieu": "salle de formation"
+          }
+        }
 
+* Dans javascript, on a même un objet spécialement pour ça : JSON (hé oui). Dans celui-ci, deux méthodes principalement vont nous intéresser : 
+
+    * JSON.parse() : transforme du JSON en éléments lisibles par javascript.
+    * JSON.stringify() : convertit depuis javascript en JSON. 
+
+#### Quelques liens pour la forme 
+* [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
+* [Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
+
+### Mise en application
+**Diaporama sans POO**
+
+Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
+et utilisez le pour faire défiler automatiquement les photos dans une img.
+
+**Diaporama en POO**
+
+Même chose mais en créant des objets Diaporama
+```javascript
+var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
+```
 
 ### Programmation Orientée Objet : 
+
 Définition extraite de [wikipédia](https://fr.wikipedia.org/wiki/Programmation_orientée_objet) sur la POO
 >Il consiste en la définition et l'interaction de briques logicielles appelées objets ; un objet représente un concept, une idée ou toute entité du monde physique, comme une voiture, une personne ou encore une page d'un livre. Il possède une structure interne et un comportement, et il sait interagir avec ses pairs. Il s'agit donc de représenter ces objets et leurs relations ; l'interaction entre les objets via leurs relations permet de concevoir et réaliser les fonctionnalités attendues, de mieux résoudre le ou les problèmes. Dès lors, l'étape de modélisation revêt une importance majeure et nécessaire pour la POO. C'est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
 
