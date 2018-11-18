@@ -10,6 +10,7 @@
 Depuis un dépôt APT
 Par exemple : VLC
 sudo apt-get install vlc
+
 [Documentation apt-get](https://doc.ubuntu-fr.org/apt-get)
 
 
