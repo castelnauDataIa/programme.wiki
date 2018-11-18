@@ -9,12 +9,14 @@
 
 * Depuis un dépôt APT
 Par exemple : VLC
+
 sudo apt-get install vlc
 
 [Documentation apt-get](https://doc.ubuntu-fr.org/apt-get)
 
 * Depuis un paquet Debian.deb
 Par exemple SublimText (ou autre éditeur de texte)
+
 sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.de
 
 [Documentation dpkg](https://doc.ubuntu-fr.org/dpkg)
