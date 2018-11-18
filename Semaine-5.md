@@ -61,6 +61,19 @@ Vidéo de présentation
 * https://www.youtube.com/playlist?list=PLVHlCYNvnqYqjnypg2Czw4vVjTL2gB7_e
 * https://www.edx.org/course/introduction-to-nodejs-4
 
+Tutos
+
+* https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js
+* https://github.com/workshopper/learnyounode
+* https://codeburst.io/node-js-by-example-part-1-668376cd4f96
+* https://codeburst.io/understanding-and-debugging-in-nodejs-fe6d7ab2f362
+* https://codeburst.io/25-node-js-tutorials-1db3b1da0260
+* https://glitch.com/edit/#!/node-beginner?path=README.md:1:0
+* https://blog.risingstack.com/node-hero-tutorial-getting-started-with-node-js/
+* https://github.com/azat-co/practicalnode
+http://nicholasjohnson.com/node/course/exercises/
+
+
 
 
 
