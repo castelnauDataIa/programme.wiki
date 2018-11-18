@@ -92,7 +92,7 @@ Côté serveur : Express
 * [Express.js guide](http://expressjsguide.com/)
 * [FREE Express.js cheatsheet.](https://gumroad.com/l/NQiQ/git-874E6FB4)
 
-#### Exercice avant dimanche minuit
+### Exercice avant dimanche minuit
 
 Chat
 
