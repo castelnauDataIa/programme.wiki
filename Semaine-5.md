@@ -1,4 +1,6 @@
-# Lundi
+# Unbuntu, Nodes.js, Express, Ajax, Jquery
+
+# Lundi 
 
 ## Premiers pas avec la ligne de commande
 
@@ -50,7 +52,7 @@ sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.de
 
 ### Objectifs bonus
 
-Créer un compte sur codingame et envoyez-le aavant dimanche minuit.
+Créer un compte sur codingame et envoyez-le avant dimanche minuit.
 Vous devez être au moins au niveau 3.
 
 ### Découverte en autonomie
@@ -80,6 +82,14 @@ Théorie
 * https://writingjavascript.org/development-environments/
 * https://blog.risingstack.com/history-of-node-js/
 * https://medium.freecodecamp.org/before-you-bury-yourself-in-packages-learn-the-node-js-runtime-itself-f9031fbd8b69
+
+# Mercredi
+Côté serveur : Express
+
+https://github.com/azat-co/expressworks
+
+
+
 
 
 
