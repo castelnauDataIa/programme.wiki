@@ -5,6 +5,13 @@
 * [Codecademy](https://www.codecademy.com/learn/learn-the-command-line)
 * [Les commandes de base de Linux](http://www.lmd.jussieu.fr/~flott/polytechnique/mec583_08/linux_vi_f77.pdf)
 
+### Installer un programme
+
+Depuis un dépôt APT
+Par exemple : VLC
+sudo apt-get install vlc
+[Documentation apt-get](https://doc.ubuntu-fr.org/apt-get)
+
 
 
 
