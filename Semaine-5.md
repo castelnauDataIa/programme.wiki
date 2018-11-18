@@ -175,7 +175,7 @@ maison2 = new Habitation("Route de St go");
 ```
 De cette manière lorsque l'on instancie une maison à partir du modèle **Habitation** cette maison possède une boîte aux lettres.
 
-Maintenant que vous savez tout (ou presque) sur la POO il ne vous reste plus qu'à aider le facteur à terminer sa tournée pour vendredi ! 🥇 
+Maintenant que vous savez tout (ou presque) sur la POO il ne vous reste plus qu'à aider le facteur à terminer sa tournée pour DIMANCHE MINUIT ! 🥇 
 
 #### Le plein de liens
 * [Introduction sur MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
@@ -197,6 +197,37 @@ Créez une classe Chrono avec :
     * [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
     * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
 * Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel? 
+
+# Vendredi
+
+Un petit dernier pour la route pou dimanche minuit
+
+#### Exercice 2 : bonjour madame la marchande
+Créez une classe Produit :
+* nom
+* prix  
+
+Créez une classe Panier avec :
+* une méthode ajoute( produit )
+* une méthode retire( produit )
+* une proprieté totalHT
+* une proprieté totalTTC  
+
+**Utilisation :** ajouter ce qu'il faut à ce code de base pour qu'il fonctionne.
+
+    var baguette = new Produit( 'Baguette', 0.85); // prix HT
+    var croissant = new Produit( 'Croissant', 0.80);
+
+    var panier = new Panier();
+    panier.ajoute(baguette);
+    panier.ajoute(croissant);
+
+    console.log(panier.totalHT);
+    console.log(panier.totalTTC);   
+
+**Bonus :** reprendre cet exemple en ajoutant une classe Viennoiserie qui hérite de la classe Produit en lui ajoutant l'attribut booléen _frais_. 
+
+
 
 
 
