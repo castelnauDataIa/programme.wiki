@@ -1,4 +1,4 @@
-# Unbuntu, Nodes.js, Express, Ajax, Jquery
+# Unbuntu, Nodes.js, Express, Ajax, Jquery, veille techno.
 
 # Lundi 
 
@@ -32,14 +32,7 @@ sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.de
 
 ### Exercice à rendre pour dimance minuit
 
-#### Développez votre Pomodoro.
 
-![Screencap](https://camo.githubusercontent.com/c95df0dc2e865b83bc11ff68c99b1eb6cf032337/68747470733a2f2f7777772e657665726e6f74652e636f6d2f6c2f41414534657048486234564f3636514a75682d656b684e43647155722d7065454a6f4d422f696d6167652e706e67)
-* décider de la tâche à effectuer ;
-* démarrer le minuteur (25 minutes) ;
-* travailler sur la tâche jusqu'à ce que le minuteur sonne et la noter comme faite ;
-* prendre une courte pause (5 minutes) ;
-* tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
 
 # Mardi
 ## Nodes.js
@@ -86,7 +79,26 @@ Théorie
 # Mercredi
 Côté serveur : Express
 
-https://github.com/azat-co/expressworks
+* [Express.js guide](http://expressjsguide.com/)
+* [Pro Express.js]() Pro Express.js 
+* [FREE Express.js cheatsheet.](https://gumroad.com/l/NQiQ/git-874E6FB4)
+
+#### Exercice avant dimanche minuit
+
+Chat
+Créez une application permettant à plusieurs personnes de s'échanger des messages.
+Pour cela, jetez un oeil à Express et Socket.io.
+En plus de chaque message, afficher le nom de l'utilisateur connecté ainsi que l'heure à laquelle le message a été ajouté.
+Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
+
+# Jeudi
+
+Ajax et Jquery
+
+
+
+
+
 
 
 
