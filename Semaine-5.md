@@ -97,7 +97,9 @@ Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
 * [Au cas où, on reprend du début.](http://jstherightway.org/)
 
 ### [Json](http://json.org) (Javascript Objet Notation)
+
 ### JSON, comment ça marche?
+
 ![Jason?](http://static1.comicvine.com/uploads/original/13/135089/5440740-9779688409-39705.jpg)
 Non, pas lui.
 * JSON est une syntaxe pour sérialiser des données. En français, ça permet de stocker des données dans un fichier qui ressemble à du texte. Ainsi, fini de caler vos données en dur dans le Js (youpi!). L'indentation est facultative mais c'est mieux quand c'est lisible. Exemple : 
@@ -120,19 +122,6 @@ Non, pas lui.
 #### Quelques liens pour la forme 
 * [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
 * [Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
-
-### Mise en application
-**Diaporama sans POO**
-
-Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
-et utilisez le pour faire défiler automatiquement les photos dans une img.
-
-**Diaporama en POO**
-
-Même chose mais en créant des objets Diaporama
-```javascript
-var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
-```
 
 ### Programmation Orientée Objet : 
 
@@ -240,9 +229,22 @@ Créez une classe Chrono avec :
     * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
 * Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel? 
 
+#### Exercice 2 
+**Diaporama sans POO**
+
+Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
+et utilisez le pour faire défiler automatiquement les photos dans une img.
+
+**Diaporama en POO**
+
+Même chose mais en créant des objets Diaporama
+```javascript
+var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
+```
+
 # Vendredi
 
-Un petit dernier pour la route pour dimanche minuit
+Un petit dernier pour la route pour dimanche minuit : 
 
 #### Exercice : bonjour madame la marchande
 Créez une classe Produit :
@@ -269,7 +271,10 @@ Créez une classe Panier avec :
 
 **Bonus :** reprendre cet exemple en ajoutant une classe Viennoiserie qui hérite de la classe Produit en lui ajoutant l'attribut booléen _frais_. 
 
-###Bonne semaine à toutes et tous 💯 🙂
+### Bonne semaine à toutes et tous 💯 🙂
+
+Extra Bonus pour ceux qui s'ennuient : 
+
 
 
 
