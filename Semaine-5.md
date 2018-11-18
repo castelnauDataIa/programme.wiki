@@ -231,19 +231,6 @@ Créez une classe Chrono avec :
     * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
 * Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel? 
 
-#### Exercice 2 
-**Diaporama sans POO**
-
-Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
-et utilisez le pour faire défiler automatiquement les photos dans une img.
-
-**Diaporama en POO**
-
-Même chose mais en créant des objets Diaporama
-```javascript
-var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
-```
-
 # Vendredi
 
 Un petit dernier pour la route pour dimanche minuit : 
@@ -275,7 +262,21 @@ Créez une classe Panier avec :
 
 ### Bonne semaine à toutes et tous 💯 🙂
 
-Extra Bonus pour ceux qui s'ennuient : 
+#### Extra Bonus 
+
+#### Exercice  
+**Diaporama sans POO**
+
+Dans un fichier texte (JSON), décrivez une liste de photos ( titre et url), puis chargez le,
+et utilisez le pour faire défiler automatiquement les photos dans une img.
+
+**Diaporama en POO**
+
+Même chose mais en créant des objets Diaporama
+```javascript
+var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
+```
+
 
 
 
