@@ -16,6 +16,7 @@ sudo apt-get install vlc
 
 [Documentation apt-get](https://doc.ubuntu-fr.org/apt-get)
 
+
 * Depuis un paquet Debian.deb
 Par exemple SublimText (ou autre éditeur de texte)
 
@@ -71,7 +72,15 @@ Tutos
 * https://glitch.com/edit/#!/node-beginner?path=README.md:1:0
 * https://blog.risingstack.com/node-hero-tutorial-getting-started-with-node-js/
 * https://github.com/azat-co/practicalnode
-http://nicholasjohnson.com/node/course/exercises/
+* http://nicholasjohnson.com/node/course/exercises/
+
+Théorie
+
+* https://codeburst.io/all-about-node-js-you-wanted-to-know-25f3374e0be7
+* https://writingjavascript.org/development-environments/
+* https://blog.risingstack.com/history-of-node-js/
+* https://medium.freecodecamp.org/before-you-bury-yourself-in-packages-learn-the-node-js-runtime-itself-f9031fbd8b69
+
 
 
 
