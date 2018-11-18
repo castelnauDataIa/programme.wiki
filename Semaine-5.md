@@ -78,7 +78,6 @@ Théorie
 Côté serveur : Express
 
 * [Express.js guide](http://expressjsguide.com/)
-* [Pro Express.js]() Pro Express.js 
 * [FREE Express.js cheatsheet.](https://gumroad.com/l/NQiQ/git-874E6FB4)
 
 #### Exercice avant dimanche minuit
@@ -92,7 +91,9 @@ Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
 
 # Jeudi
 
-Ajax et Jquery
+
+
+
 
 
 
