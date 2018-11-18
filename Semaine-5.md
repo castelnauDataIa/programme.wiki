@@ -1,6 +1,11 @@
 # Unbuntu, Nodes.js, Express, POO et JSON, Veille techno.
 
-## Entretiens individuels
+## Entretiens individuels : Florent (les2), Lucas, Rachel et Joris.
+
+sur ces entretiens, nous faisons un bilan sur votre [assuidité ..] 
+(https://www.larousse.fr/dictionnaires/francais/assiduit%C3%A9/5819) et motivation
+
+
 
 # Lundi 
 
