@@ -1,4 +1,4 @@
-# Unbuntu, Nodes.js, Express, Ajax, Jquery, veille techno.
+# Unbuntu, Nodes.js, Express, POO et JSON, veille techno.
 
 # Lundi 
 
@@ -90,6 +90,115 @@ En plus de chaque message, afficher le nom de l'utilisateur connecté ainsi que 
 Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
 
 # Jeudi
+
+### Les bases de Js
+
+* [Au cas où, on reprend du début.](http://jstherightway.org/)
+
+### Programmation Orientée Objet : 
+Définition extraite de [wikipédia](https://fr.wikipedia.org/wiki/Programmation_orientée_objet) sur la POO
+>Il consiste en la définition et l'interaction de briques logicielles appelées objets ; un objet représente un concept, une idée ou toute entité du monde physique, comme une voiture, une personne ou encore une page d'un livre. Il possède une structure interne et un comportement, et il sait interagir avec ses pairs. Il s'agit donc de représenter ces objets et leurs relations ; l'interaction entre les objets via leurs relations permet de concevoir et réaliser les fonctionnalités attendues, de mieux résoudre le ou les problèmes. Dès lors, l'étape de modélisation revêt une importance majeure et nécessaire pour la POO. C'est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
+
+#### Un facteur fait sa tournée...
+Vous allez découvrir la notion de POO à travers un didacticiel concret se terminant par un exercice.
+La question de la POO s'aborde sur deux axes : 
+- La conception : rechercher une correspondance entre les objets du monde réel (sujet de l'exercice) et les objets à créer dans le programme (le  virtuel). On parle également de design, de modélisation.
+- La technique : création, manipulation des objets dans le code du langage de programmation choisi.
+
+Le facteur fait sa tournée. Comment représenter cette problématique dans du code ?
+Dans un premier temps il faut chercher à identifier les **acteurs** (tout types d'acteurs : personnes, choses, concepts...) et les *actions* qui ont une place importante dans la réalisation de sa tournée c'est à dire sans lesquelles la tâche à effectuer ne pourrait être réalisable. 
+Lors de sa tournée le **facteur** *dépose* **les courriers** dans des **boîtes aux lettres**.
+
+Commençons par modéliser un des acteurs objets découverts : la boîte aux lettres
+```Javascript
+let bal = {}
+```
+Voilà on a créé un objet en Javascript ! Mais vu d'ici il ne semble pas faire grand chose...
+A quoi sert notre boîte aux lettres ?
+- A y déposer du courrier
+- A le stocker en attendant qu'on le retire après la dure journée de formation ! 😉 
+- Et évidemment à le retirer
+
+Comment cela se représente t-il ?
+
+```Javascript
+let bal = {
+    courriers: [],
+    deposerCourrier: function(courrier){...},
+    retirerCourrier: function(){...}
+}
+```
+Mais vous allez dire : "ce n'est pas du Javascript ça ??" Et bien oui et non.. Nous avons utilisé un [littéral initialisateur](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Opérateurs/Initialisateur_objet) au format [Json](http://json.org) (Javascript Objet Notation).
+Ce qu'il faut savoir c'est qu'en Javascript il y a plusieurs façons de créer un objet. Bien que nous utiliserons principalement les initialisateurs voici comment peut également s'écrire l'exemple ci-dessus.
+
+```Javascript
+let bal = new Object();
+bal.courriers = [];
+bal.deposerCourrier = function(courrier){...};
+bal.retirerCourrier = function(){...};
+```
+Vous ferez votre choix entre l'une et l'autre façon d'écrire.
+Comment utilise t-on un objet ? Comment accède t-on a ses propriétés ? Comment appelle t-on ses méthodes ?
+```Javascript
+bal.courriers
+bal.deposerCourrier(courrierx)
+```
+[Utiliser les objets](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Utiliser_les_objets). 
+
+**Premier exercice** : en TDD compléter le code ci-dessus  pour déposer et retirer le courrier de la boîte aux lettres.
+Maintenant que nous avons modélisé notre premier objet, revenons à la conception. Le facteur doit délivrer un courrier à une adresse mais ce n'est pas la boîte aux lettres qui a une adresse, c'est l'habitation. Le **facteur** *dépose* le **courrier** dans la **boîte aux lettres** d'une **habitation** sise à une adresse.
+Un nouvel objet vient d'apparaître, modélisons le :
+```Javascript
+let habitation = {
+    adresse:"Chemin des développeurs",
+    bal: {
+        courriers: [],
+        deposerCourrier: function(courrier){...},
+        retirerCourrier: function(){...}
+         }
+}
+```
+Le problème maintenant est que si devons modéliser les maisons d'un village, il faudrait dupliquer 200 fois ce code en changeant l'adresse. Le développeur étant un fénéant devant l'éternel (dixit Laurent 😉 ) il a inventé un système pour créer plus simplement les objets à partir d'un modèle.
+
+```Javascript
+function Habitation(adresse){
+    this.adresse = adresse;
+    this.bal = {
+        courriers: [],
+        deposerCourrier: function(courrier){...},
+        retirerCourrier: function(){...}
+    }
+}
+maison1 = new Habitation("Chemin des développeurs");
+maison2 = new Habitation("Route de St go");
+[...]
+```
+De cette manière lorsque l'on instancie une maison à partir du modèle **Habitation** cette maison possède une boîte aux lettres.
+
+Maintenant que vous savez tout (ou presque) sur la POO il ne vous reste plus qu'à aider le facteur à terminer sa tournée pour vendredi ! 🥇 
+
+#### Le plein de liens
+* [Introduction sur MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
+* [Grafikart : POO en Js](https://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466)
+* [Le chapitre POO dans Eloquent Javascript](http://fr.eloquentjavascript.net/chapter8.html)
+* [POO, prototype et Js](http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
+* [Prototypage et héritage](http://blog.xebia.fr/2013/06/10/javascript-retour-aux-bases-constructeur-prototype-et-heritage/)
+
+### Exercices pour dimanche minuit
+#### Exercice 1 : chrono
+Créez une classe Chrono avec :
+
+* une méthode start()
+* une méthode pause()
+* une méthode stop()
+* une propriété currentTime    
+
+* Indices : 
+    * [setTimeout](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setTimeout)
+    * [setInterval](https://developer.mozilla.org/fr/docs/Web/API/WindowTimers/setInterval)
+* Bonus : Mesurer le temps que met le chrono pour écouler 5 min. Même chose pour 10 min. Comment réduire l'écart entre le temps affiché et le temps réel? 
+
+
 
 
 
