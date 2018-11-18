@@ -40,7 +40,7 @@ sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.de
 * tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
 
 # Mardi
-Nodes.js
+## Nodes.js
 
 ### Objectifs
 
