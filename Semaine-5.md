@@ -1,14 +1,8 @@
 # Unbuntu, Nodes.js, Express, POO et JSON, Veille techno.
 
-La semaine prochaine 
-Sur ces entretiens, nous faisons un bilan sur votre 
-
-[assuidité](https://www.larousse.fr/dictionnaires/francais/assiduit%C3%A9/5819)
+La semaine prochaine nous ferons des entretiens individuels qui ont pour but de voir où vous en êtes, les problèmes que vous rencontrez et comment vous arrivez à les surmonter.
 
 Sachez également que vous allez avoir un test d'évaluation sur vos acquis depuis que vous avez commencé : la semaine prochaine ou la suivante. 
-
-
-
 
 # Lundi 
 
