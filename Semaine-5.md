@@ -1,6 +1,5 @@
 # Unbuntu, Nodes.js, Express, POO et JSON, Veille techno.
 
-## Entretiens individuels : Florent (les2), Lucas, Rachel et Joris.
 
 sur ces entretiens, nous faisons un bilan sur votre 
 
