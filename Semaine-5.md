@@ -1,7 +1,7 @@
 # Unbuntu, Nodes.js, Express, POO et JSON, Veille techno.
 
-
-sur ces entretiens, nous faisons un bilan sur votre 
+La semaine prochaine 
+Sur ces entretiens, nous faisons un bilan sur votre 
 
 [assuidité](https://www.larousse.fr/dictionnaires/francais/assiduit%C3%A9/5819)
 
@@ -53,8 +53,6 @@ sudo dpkg -i ./Downloads/sublime-text_build-3114_amd64.de
 
 ### Objectifs bonus
 
-Créer un compte sur codingame et envoyez-le avant dimanche minuit.
-Vous devez être au moins au niveau 3.
 
 ### Découverte en autonomie
 
