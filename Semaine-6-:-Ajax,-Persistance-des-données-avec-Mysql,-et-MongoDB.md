@@ -3,11 +3,11 @@
 ## Lundi
 
 Configuration des groupes : 
-* Nassim, Mélody, Joris, Florent M et Mathieu P
-* Thomas, Qais, Amandine, Florent D et Samir
+* Samir, Mélody, Joris, Florent M et Mathieu P
+* Thomas, Cris, Amandine, Florent D et Nassim
 * Serge, Célia, Valentin, Benjamin et Mathieu L
 * Matthieu D, Ronan, Haifa, Axel et Anthony
-* Lucas, Rachel, Islème, Cris
+* Lucas, Rachel, Islème, Qais
 
 
 Commençons par les notions de bases
