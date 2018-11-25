@@ -195,6 +195,6 @@ Les résultats doivent être arrondis.
 * Les deux exos sur les chats et chiens
 * Le pomodoro
 
-### Lundi chaque groupe présentera aux autres leur travail réalisé.
+### Lundi prochchaque groupe présentera aux autres leur travail réalisé.
 
 Bonne semaine à toutes et tous.
