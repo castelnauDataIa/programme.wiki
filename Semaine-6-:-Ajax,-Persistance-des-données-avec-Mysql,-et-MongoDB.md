@@ -2,8 +2,8 @@ Cette semaine nous allons commencer les entretiens individuels.
 
 Nous verrons : 
 
-Valentin, Florent D, Anthony, Islème, Amandine, Mathieu L, Lucas, Nassim 
-Benjamin, Ronan, Haifa, Rachel, Anthony, Cris, Samir et Cris. (Pas forcément dans l'ordre).
+Valentin, Florent D, Anthony, Islème, Amandine, Mathieu L, Lucas, Nassim, 
+Benjamin, Ronan, Mélody, Rachel, Anthony, Cris, Samir et Cris. (Pas forcément dans l'ordre).
 
 ## Lundi
 
