@@ -1,14 +1,20 @@
-# Ajax
+Cette semaine nous allons commencer les entretiens individuels.
+
+Nous verrons : 
+
+Valentin, Florent D, Anthony, Islème, Amandine, Mathieu L, Lucas, Nassim 
+Benjamin, Ronan, Haifa, Rachel, Anthony, Cris, Samir et Cris.
 
 ## Lundi
 
 Configuration des groupes : 
-* Samir, Mélody, Joris, Florent M et Mathieu P
-* Thomas, Cris, Amandine, Florent D et Nassim
-* Serge, Célia, Valentin, Benjamin et Mathieu L
-* Matthieu D, Ronan, Haifa, Axel et Anthony
-* Lucas, Rachel, Islème, Qais
+* Samir, Mélody, Joris, Florent M et Mathieu P (Groupe 1)
+* Thomas, Cris, Amandine, Florent D et Nassim (Groupe 2)
+* Serge, Célia, Valentin, Benjamin et Mathieu L (Groupe 3)
+* Matthieu D, Ronan, Haifa, Axel et Anthony (Groupe 4)
+* Lucas, Rachel, Islème, Qais (Groupe 5)
 
+# Ajax
 
 Commençons par les notions de bases
 
@@ -52,9 +58,20 @@ Créer une liste déroulante avec les noms des clients de la base et  lorsque  q
 ## Mardi et mercredi
 
 ### Projet
-Ce projet va vous permettre d'explorer la sauvegarde de données depuis une application écrite en javascript, exécutée par nodeJs et ce en utilisant 2 bases de données différentes.
+Ce projet va vous permettre d'explorer la sauvegarde de données depuis une application écrite en javascript, exécutée par nodeJs et ce en utilisant 2 bases de données différentes. 
 
-### Par groupe de 5 : voir la configuration plus haut
+Chaque groupe sera composé d'un scrum master (pour rappel il n'est pas question de chef de projet)
+
+Si besoin relire le lien que je vous ai mis la semaine dernière pour le bon déroulement des itérations et sur le rôle important d'utiliser cette méthode pour les projets de groupe. 
+
+Vous avez à votre disposition, pour ceux qui veulent du visuel, post-it et stylos (nous enlèverons si besoin les tableaux au mur), et pour ceux qui préfèrent gérer via Trello le peuvent aussi. Décision à prendre en groupe bien évidemment.
+
+### Par groupe : voir la configuration plus haut
+Groupe 1 : Mysql
+Groupe 2 : MongoDb
+Groupe 3 : Mysql
+Groupe 4 : MongoDB
+Groupe 5 : MongoDB
 
 ## Réalisations attendues
 
@@ -178,3 +195,7 @@ Les résultats doivent être arrondis.
 * Développez un nombre
 * Les deux exos sur les chats et chiens
 * Le pomodoro
+
+### Lundi chaque groupe présentera aux autres leur travail réalisé.
+
+Bonne semaine à toutes et tous.
