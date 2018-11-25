@@ -3,7 +3,7 @@ Cette semaine nous allons commencer les entretiens individuels.
 Nous verrons : 
 
 Valentin, Florent D, Anthony, Islème, Amandine, Mathieu L, Lucas, Nassim 
-Benjamin, Ronan, Haifa, Rachel, Anthony, Cris, Samir et Cris.
+Benjamin, Ronan, Haifa, Rachel, Anthony, Cris, Samir et Cris. (Pas forcément dans l'ordre).
 
 ## Lundi
 
@@ -27,7 +27,7 @@ Commençons par les notions de bases
 
 #### XML ?!
 
-* XML reprend le même objectif que celui qu'on a vu pour JSON : stocker des données dans un fichier. Sauf qu'il utilise pour cela une syntaxe bien précise, avec notamment des balises (comme HTML). Ca donne quelque chose comme ça (en l'indentant, ce sera tout de suite plus lisible... comme HTML) : 
+* XML reprend le même objectif que celui qu'on a vu pour JSON : stocker des données dans un fichier. Sauf qu'il utilise pour cela une syntaxe bien précise, avec notamment des balises (comme HTML). Ca donne quelque chose comme ça (en l'indentant, ce sera tout de suite plus lisible...) : 
 
       `<?xml version="1.0"?>`
        `<contact-info>`
