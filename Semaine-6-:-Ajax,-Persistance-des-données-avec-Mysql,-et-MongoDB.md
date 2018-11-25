@@ -2,6 +2,14 @@
 
 ## Lundi
 
+Configuration des groupes : 
+* Nassim, Mélody, Joris, Florent M et Mathieu P
+* Thomas, Qais, Amandine, Florent D et Samir
+* Serge, Célia, Valentin, Benjamin et Mathieu L
+* Matthieu D, Ronan, Haifa, Axel et Anthony
+* Lucas, Rachel, Islème, Cris
+
+
 Commençons par les notions de bases
 
 ![C'est du propre](http://scrat.hellocoton.fr/img/classic/avis-ajax-5000-je-nettoie-tout-distribues-gratuitement-13137164.jpg)
