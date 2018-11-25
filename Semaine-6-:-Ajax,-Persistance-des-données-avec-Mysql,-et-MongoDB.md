@@ -183,7 +183,6 @@ Les résultats doivent être arrondis.
 ### Quelques liens
 
 * [S'améliorer avec Js](http://developer.telerik.com/featured/leveling-up-your-javascript/)
-* [Un peu de veille](http://www.scoop.it/u/thao-phan-dinh)
 * [Ce qu'il vous faut pour gérer les dates](https://momentjs.com)  
 
 
